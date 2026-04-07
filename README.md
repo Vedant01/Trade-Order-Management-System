@@ -1,4 +1,4 @@
-### Speceal thanks to [Aarav](https://github.com/Arrowsincoming24) 
+### Special thanks to [Aarav](https://github.com/Arrowsincoming24) 
 # Fix Trading Simulator
 
 - [Overview](#overview)
